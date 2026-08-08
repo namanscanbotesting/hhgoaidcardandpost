@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Background circle -->
+  <circle cx="24" cy="24" r="24" fill="#FF6B35"/>
+  
+  <!-- Frame icon (simplified) -->
+  <rect x="12" y="12" width="24" height="24" rx="2" fill="none" stroke="white" stroke-width="3"/>
+  <circle cx="24" cy="20" r="4" fill="white"/>
+  <path d="M16 32 L24 26 L32 32" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Hashtag symbol -->
+  <text x="36" y="14" font-size="10" font-weight="bold" fill="#00B4A6">#</text>
+</svg>
